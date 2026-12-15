@@ -1,0 +1,26 @@
+# UNTESTED. All three services share one SQLite file on a named volume, which works on a single host only.
+x-app: &app
+  build: .
+  environment:
+    RERANK_POOL: "10"
+    RERANK_MAX_CHARS: "400"
+  volumes:
+    - data:/data
+services:
+  api:
+    <<: *app
+    ports: ["8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 15s
+      retries: 5
+  processor:
+    <<: *app
+    command: ["python", "-m", "streamsearch.workers.processor"]
+    restart: unless-stopped
+  indexer:
+    <<: *app
+    command: ["python", "-m", "streamsearch.workers.indexer"]
+    restart: unless-stopped
+volumes:
+  data:

@@ -1,0 +1,11 @@
+{
+  "hybrid + rerank": {
+    "recall@10": 0.95,
+    "precision@10": 0.095,
+    "mrr": 0.8784,
+    "ndcg@10": 0.8958,
+    "latency_p50_ms": 519.1,
+    "latency_p95_ms": 840.6,
+    "queries": 120
+  }
+}
