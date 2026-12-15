@@ -1,0 +1,85 @@
+# Production-style stack: PostgreSQL + Redpanda (Kafka API) + OpenSearch + Redis + Prometheus + Grafana.
+# UNTESTED: never run by its author (no Docker access). Needs roughly 6 GB of free RAM. Run from this folder:
+#   docker compose up --build
+x-app: &app
+  build:
+    context: ../..
+    args:
+      EXTRAS: ml,agent,connectors,postgres,kafka,opensearch,redis
+  environment:
+    DATABASE_URL: postgresql://streamsearch:streamsearch@postgres:5432/streamsearch
+    BROKER: kafka
+    KAFKA_BOOTSTRAP: redpanda:9092
+    INDEX_BACKEND: opensearch
+    OPENSEARCH_URL: http://opensearch:9200
+    CACHE_BACKEND: redis
+    REDIS_URL: redis://redis:6379/0
+    HF_HOME: /models
+  volumes:
+    - models:/models
+  depends_on:
+    postgres: {condition: service_healthy}
+    redpanda: {condition: service_healthy}
+    opensearch: {condition: service_healthy}
+    redis: {condition: service_healthy}
+services:
+  postgres:
+    image: postgres:16
+    environment: {POSTGRES_USER: streamsearch, POSTGRES_PASSWORD: streamsearch, POSTGRES_DB: streamsearch}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U streamsearch"]
+      interval: 5s
+      retries: 20
+  redpanda:
+    image: docker.redpanda.com/redpandadata/redpanda:v24.2.7
+    command: >
+      redpanda start --smp 1 --memory 1G --reserve-memory 0M --overprovisioned --node-id 0 --check=false
+      --kafka-addr internal://0.0.0.0:9092 --advertise-kafka-addr internal://redpanda:9092
+    volumes: [redpanda:/var/lib/redpanda/data]
+    healthcheck:
+      test: ["CMD-SHELL", "rpk cluster health | grep -q 'Healthy:.*true'"]
+      interval: 10s
+      retries: 30
+  opensearch:
+    image: opensearchproject/opensearch:2.17.1
+    environment:
+      discovery.type: single-node
+      DISABLE_SECURITY_PLUGIN: "true"
+      DISABLE_INSTALL_DEMO_CONFIG: "true"
+      OPENSEARCH_JAVA_OPTS: -Xms512m -Xmx512m
+    ulimits: {nofile: {soft: 65536, hard: 65536}}
+    volumes: [osdata:/usr/share/opensearch/data]
+    healthcheck:
+      test: ["CMD-SHELL", "curl -s localhost:9200/_cluster/health | grep -Eq 'green|yellow'"]
+      interval: 10s
+      retries: 30
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 20
+  api:
+    <<: *app
+    ports: ["8000:8000"]
+  processor:
+    <<: *app
+    command: ["python", "-m", "streamsearch.workers.processor"]
+    restart: unless-stopped
+  indexer:
+    <<: *app
+    command: ["python", "-m", "streamsearch.workers.indexer"]
+    restart: unless-stopped
+  prometheus:
+    image: prom/prometheus:v2.54.1
+    volumes: [./prometheus.yml:/etc/prometheus/prometheus.yml:ro]
+    ports: ["9090:9090"]
+  grafana:
+    image: grafana/grafana:11.2.0
+    environment: {GF_AUTH_ANONYMOUS_ENABLED: "true", GF_AUTH_ANONYMOUS_ORG_ROLE: Admin}  # local development only
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports: ["3000:3000"]
+volumes: {pgdata: {}, redpanda: {}, osdata: {}, models: {}}

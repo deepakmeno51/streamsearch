@@ -1,0 +1,962 @@
+[
+  {
+    "query": "HikariCP JDBC 4.1 compliance hsqldb",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/191": 2
+    },
+    "generated": true,
+    "source_title": "JDBC compliance check false positive with hsqldb"
+  },
+  {
+    "query": "Why does HikariCP report HSQLDB as JDBC 4.1 compliant when network timeout is unsupported?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/191": 2
+    },
+    "generated": true,
+    "source_title": "JDBC compliance check false positive with hsqldb"
+  },
+  {
+    "query": "HikariCP DataSource driverClass JDBC url",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/15": 2
+    },
+    "generated": true,
+    "source_title": "Allow DataSource configuration via driverClass"
+  },
+  {
+    "query": "How can I configure HikariCP DataSource to set JDBC URL, username, and password without relying on a specific driver class?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/15": 2
+    },
+    "generated": true,
+    "source_title": "Allow DataSource configuration via driverClass"
+  },
+  {
+    "query": "HikariCP sbt debug logs",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/292": 2
+    },
+    "generated": true,
+    "source_title": "Hikari logs continue to print debugging output in sbt when no tasks are running"
+  },
+  {
+    "query": "Why does HikariCP keep logging in sbt after tests complete?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/292": 2
+    },
+    "generated": true,
+    "source_title": "Hikari logs continue to print debugging output in sbt when no tasks are running"
+  },
+  {
+    "query": "Raw SQL statement mapping typo features",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/1743": 2
+    },
+    "generated": true,
+    "source_title": "Typo on features page of website"
+  },
+  {
+    "query": "Where can I find the typo in the 'Raw SQL' section on the documentation site?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/1743": 2
+    },
+    "generated": true,
+    "source_title": "Typo on features page of website"
+  },
+  {
+    "query": "pgbouncer EDB PostgreSQL Windows WSAEWOULDBLOCK",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/pull/188": 2
+    },
+    "generated": true,
+    "source_title": "Fixed issue #161 unable to connect to EDB-PostGreSQL"
+  },
+  {
+    "query": "How can I resolve a WSAEWOULDBLOCK error when connecting to EDB PostgreSQL through pgbouncer on Windows?",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/pull/188": 2
+    },
+    "generated": true,
+    "source_title": "Fixed issue #161 unable to connect to EDB-PostGreSQL"
+  },
+  {
+    "query": "SQLAlchemy SQLite boolean reflection bug",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/808": 2
+    },
+    "generated": true,
+    "source_title": "SQLite reflection doesn't recognize Boolean"
+  },
+  {
+    "query": "Why can't SQLAlchemy detect Boolean columns in SQLite during reflection?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/808": 2
+    },
+    "generated": true,
+    "source_title": "SQLite reflection doesn't recognize Boolean"
+  },
+  {
+    "query": "HikariCP NullPointerException close connection",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/270": 2
+    },
+    "generated": true,
+    "source_title": "NullPointerException when closing connection"
+  },
+  {
+    "query": "What triggers a NullPointerException in HikariCP during connection cleanup?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/270": 2
+    },
+    "generated": true,
+    "source_title": "NullPointerException when closing connection"
+  },
+  {
+    "query": "HikariCP ConcurrentBag Java7 compatibility flag",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/pull/98": 2
+    },
+    "generated": true,
+    "source_title": "Reuse IS_JAVA7 from PoolUtilities"
+  },
+  {
+    "query": "Where is the Java 7 compatibility flag implemented in HikariCP's concurrent bag?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/pull/98": 2
+    },
+    "generated": true,
+    "source_title": "Reuse IS_JAVA7 from PoolUtilities"
+  },
+  {
+    "query": "psycopg conninfo_encoding ImportError amazonlinux",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/issues/206": 2
+    },
+    "generated": true,
+    "source_title": "ImportError: cannot import name conninfo_encoding"
+  },
+  {
+    "query": "How can I resolve the import error that occurs after installing psycopg-binary on Amazon Linux?",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/issues/206": 2
+    },
+    "generated": true,
+    "source_title": "ImportError: cannot import name conninfo_encoding"
+  },
+  {
+    "query": "sqlalchemy eager loading circular chains",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/355": 2
+    },
+    "generated": true,
+    "source_title": "eager loading doesnt end circular chains properly"
+  },
+  {
+    "query": "How to stop SQLAlchemy prefetch from looping infinitely in bidirectional relationships?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/355": 2
+    },
+    "generated": true,
+    "source_title": "eager loading doesnt end circular chains properly"
+  },
+  {
+    "query": "psycopg pipeline mode transaction error",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/pull/297": 2
+    },
+    "generated": true,
+    "source_title": "Sync the client on sync() and commit()"
+  },
+  {
+    "query": "What is the updated behavior for psycopg connection after a transaction failure in pipeline mode?",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/pull/297": 2
+    },
+    "generated": true,
+    "source_title": "Sync the client on sync() and commit()"
+  },
+  {
+    "query": "Tomcat JNDI HikariJNDIFactory issue",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/324": 2
+    },
+    "generated": true,
+    "source_title": "Tomcat + JNDI strange behaviour"
+  },
+  {
+    "query": "Why does HikariCP behave oddly when configured as a JNDI datasource in Tomcat?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/324": 2
+    },
+    "generated": true,
+    "source_title": "Tomcat + JNDI strange behaviour"
+  },
+  {
+    "query": "HikariCP Spring Hibernate wiki config not working",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/262": 2
+    },
+    "generated": true,
+    "source_title": "Spring-Hibernate config example in wiki does not work"
+  },
+  {
+    "query": "Why does the HikariCP example in the Spring-Hibernate wiki fail?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/262": 2
+    },
+    "generated": true,
+    "source_title": "Spring-Hibernate config example in wiki does not work"
+  },
+  {
+    "query": "pgbouncer username exceeds MAX_USERNAME",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/353": 2
+    },
+    "generated": true,
+    "source_title": "Long username brings pgbouncer down (PAM auth_type) , when username size > MAX_USERNAME , + a patch that fixes it."
+  },
+  {
+    "query": "Why does pgbouncer terminate when a PAM user name is too long?",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/353": 2
+    },
+    "generated": true,
+    "source_title": "Long username brings pgbouncer down (PAM auth_type) , when username size > MAX_USERNAME , + a patch that fixes it."
+  },
+  {
+    "query": "httpx URIReference public API",
+    "relevant": {
+      "https://github.com/encode/httpx/pull/170": 2
+    },
+    "generated": true,
+    "source_title": "Remove 'URIReference' from public interfaces"
+  },
+  {
+    "query": "What change eliminated rfc3986.uri.URIReference from httpx's public API?",
+    "relevant": {
+      "https://github.com/encode/httpx/pull/170": 2
+    },
+    "generated": true,
+    "source_title": "Remove 'URIReference' from public interfaces"
+  },
+  {
+    "query": "psycopg pool_async wait future typeshed",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/pull/195": 2
+    },
+    "generated": true,
+    "source_title": "Change type of `wait` in `pool_async.py`"
+  },
+  {
+    "query": "What was the solution to the future error highlighted by Typeshed in psycopg's asynchronous pool implementation?",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/pull/195": 2
+    },
+    "generated": true,
+    "source_title": "Change type of `wait` in `pool_async.py`"
+  },
+  {
+    "query": "SQLAlchemy MSSQL LIMIT OFFSET",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/638": 2
+    },
+    "generated": true,
+    "source_title": "MSSQL fails when issued with LIMIT / OFFSET queries needed for Pagination"
+  },
+  {
+    "query": "How to use OFFSET for paging in SQL Server with SQLAlchemy?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/638": 2
+    },
+    "generated": true,
+    "source_title": "MSSQL fails when issued with LIMIT / OFFSET queries needed for Pagination"
+  },
+  {
+    "query": "pgbouncer new release dev tree production",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/27": 2
+    },
+    "generated": true,
+    "source_title": "New Release?"
+  },
+  {
+    "query": "Is there a scheduled release for pgbouncer soon?",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/27": 2
+    },
+    "generated": true,
+    "source_title": "New Release?"
+  },
+  {
+    "query": "HikariCP keep alive check exception",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/28": 2
+    },
+    "generated": true,
+    "source_title": "Exception during keep alive check"
+  },
+  {
+    "query": "Why is HikariCP throwing a communications link failure after upgrading to 1.2.6?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/28": 2
+    },
+    "generated": true,
+    "source_title": "Exception during keep alive check"
+  },
+  {
+    "query": "chat analytics schema SQL",
+    "relevant": {
+      "https://schemaweaver.dev/blog/google-conversational-analytics-schemaweaver": 2
+    },
+    "generated": true,
+    "source_title": "Google's Conversational Analytics and PostgreSQL/MySQL"
+  },
+  {
+    "query": "What relational database schema is best suited for storing conversation logs?",
+    "relevant": {
+      "https://schemaweaver.dev/blog/google-conversational-analytics-schemaweaver": 2
+    },
+    "generated": true,
+    "source_title": "Google's Conversational Analytics and PostgreSQL/MySQL"
+  },
+  {
+    "query": "pgbouncer changelog avg_query typo",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/296": 2
+    },
+    "generated": true,
+    "source_title": "Typos in the changelog"
+  },
+  {
+    "query": "Why does the pgbouncer release notes list avg_query three times?",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/296": 2
+    },
+    "generated": true,
+    "source_title": "Typos in the changelog"
+  },
+  {
+    "query": "pgbouncer max_client_conn error",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/293": 2
+    },
+    "generated": true,
+    "source_title": "pgbouncer : no more connection allowed error"
+  },
+  {
+    "query": "Why is pgbouncer reporting max client connections exceeded in session pool mode even when the pool size is set to 300?",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/293": 2
+    },
+    "generated": true,
+    "source_title": "pgbouncer : no more connection allowed error"
+  },
+  {
+    "query": "psycopg 3.0.4 libpq 14.1 CVE-2021-23214",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/issues/149": 2
+    },
+    "generated": true,
+    "source_title": "Waiting for PostgreSQL 14.1 package for next binary release."
+  },
+  {
+    "query": "When will Psycopg 3.0.4 include the libpq 14.1 update for CVE-2021-23214?",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/issues/149": 2
+    },
+    "generated": true,
+    "source_title": "Waiting for PostgreSQL 14.1 package for next binary release."
+  },
+  {
+    "query": "pgbouncer auth_dbname auth_query",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/pull/313": 2
+    },
+    "generated": true,
+    "source_title": "auth_dbname option for database definitions"
+  },
+  {
+    "query": "How can I configure pgbouncer to send authentication queries to a dedicated database?",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/pull/313": 2
+    },
+    "generated": true,
+    "source_title": "auth_dbname option for database definitions"
+  },
+  {
+    "query": "sqlalchemy func documentation bug",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/399": 2
+    },
+    "generated": true,
+    "source_title": "document \"func\" keyword better"
+  },
+  {
+    "query": "How to enhance SQLAlchemy docs for function keyword usage, covering ANSI functions and functions returning result sets?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/399": 2
+    },
+    "generated": true,
+    "source_title": "document \"func\" keyword better"
+  },
+  {
+    "query": "httpx middleware package",
+    "relevant": {
+      "https://github.com/encode/httpx/pull/325": 2
+    },
+    "generated": true,
+    "source_title": "Refactor middleware"
+  },
+  {
+    "query": "What changes were applied to httpx's middleware layout in the closed PR?",
+    "relevant": {
+      "https://github.com/encode/httpx/pull/325": 2
+    },
+    "generated": true,
+    "source_title": "Refactor middleware"
+  },
+  {
+    "query": "HikariCP isValid timeout separate",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/234": 2
+    },
+    "generated": true,
+    "source_title": "Allow separate maximum timeout for Jdbc4 connection isValid"
+  },
+  {
+    "query": "What setting in HikariCP determines the timeout for the isValid() check, and how can I adjust it separately from the connection acquisition timeout?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/234": 2
+    },
+    "generated": true,
+    "source_title": "Allow separate maximum timeout for Jdbc4 connection isValid"
+  },
+  {
+    "query": "sqlalchemy dynamic relationship empty set",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/938": 2
+    },
+    "generated": true,
+    "source_title": "Dynamic relation returns empty set"
+  },
+  {
+    "query": "Why does a dynamic relationship in SQLAlchemy sometimes return no results if the related object isn't stored in a variable?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/938": 2
+    },
+    "generated": true,
+    "source_title": "Dynamic relation returns empty set"
+  },
+  {
+    "query": "SQLAlchemy ForeignKey multiple use table creation bug",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/1238": 2
+    },
+    "generated": true,
+    "source_title": "ForeignKey reference can't be used multiple times at table creation"
+  },
+  {
+    "query": "What causes a missing foreign key when a ForeignKey object is assigned to multiple columns in SQLAlchemy?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/1238": 2
+    },
+    "generated": true,
+    "source_title": "ForeignKey reference can't be used multiple times at table creation"
+  },
+  {
+    "query": "psycopg3 ST_GeographyFromText geometry",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/issues/334": 2
+    },
+    "generated": true,
+    "source_title": "psycopg.errors.InternalError_: parse error - invalid geometry"
+  },
+  {
+    "query": "Why does my geography update query break after moving to psycopg3?",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/issues/334": 2
+    },
+    "generated": true,
+    "source_title": "psycopg.errors.InternalError_: parse error - invalid geometry"
+  },
+  {
+    "query": "HikariDataSource IConnectionCustomizer setConnectionCustomizer",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/78": 2
+    },
+    "generated": true,
+    "source_title": "add method like setConnectionCustomizer(IConnectionCustomizer) to HikariDataSource"
+  },
+  {
+    "query": "How can I inject an instance of a connection customizer into HikariCP instead of passing a class name?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/78": 2
+    },
+    "generated": true,
+    "source_title": "add method like setConnectionCustomizer(IConnectionCustomizer) to HikariDataSource"
+  },
+  {
+    "query": "HikariCP NoSuchMethodError abort java6",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/161": 2
+    },
+    "generated": true,
+    "source_title": "java.lang.NoSuchMethodError"
+  },
+  {
+    "query": "How to resolve missing abort method in HikariCP when using Java 6?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/161": 2
+    },
+    "generated": true,
+    "source_title": "java.lang.NoSuchMethodError"
+  },
+  {
+    "query": "HikariCP maximum connection pool size load testing",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/330": 2
+    },
+    "generated": true,
+    "source_title": "Maximum Connection Pool Size in production/Load testing"
+  },
+  {
+    "query": "Why does HikariCP give 'Could not acquire connection after waiting 30000ms' under high concurrency?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/330": 2
+    },
+    "generated": true,
+    "source_title": "Maximum Connection Pool Size in production/Load testing"
+  },
+  {
+    "query": "psycopg copy.write bytearray memoryview",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/issues/254": 2
+    },
+    "generated": true,
+    "source_title": "Allow bytearray, memoryview as input to `copy.write()`"
+  },
+  {
+    "query": "Can Psycopg's copy.write accept other buffer types besides bytes?",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/issues/254": 2
+    },
+    "generated": true,
+    "source_title": "Allow bytearray, memoryview as input to `copy.write()`"
+  },
+  {
+    "query": "pyodbc DSN SQL Server SQLAlchemy",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/724": 2
+    },
+    "generated": true,
+    "source_title": "Add a way to pass DSN to pyodbc in mssql"
+  },
+  {
+    "query": "How can I configure pyodbc to use a DSN instead of a connection string in SQLAlchemy for a SQL Server database?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/724": 2
+    },
+    "generated": true,
+    "source_title": "Add a way to pass DSN to pyodbc in mssql"
+  },
+  {
+    "query": "pgbouncer auth_type any userlist.txt",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/51": 2
+    },
+    "generated": true,
+    "source_title": "auth_type=any should use client username & password"
+  },
+  {
+    "query": "How can I configure pgBouncer to use the client's username and password when using auth_type=any?",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/51": 2
+    },
+    "generated": true,
+    "source_title": "auth_type=any should use client username & password"
+  },
+  {
+    "query": "pgbouncer LISTEN NOTIFY block",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/417": 2
+    },
+    "generated": true,
+    "source_title": "pgbouncer rejecting \"forbidden\" commands"
+  },
+  {
+    "query": "How to configure pgbouncer to refuse executing LISTEN, NOTIFY, or SET in transaction or statement pooling mode?",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/417": 2
+    },
+    "generated": true,
+    "source_title": "pgbouncer rejecting \"forbidden\" commands"
+  },
+  {
+    "query": "pgbouncer auth_query auth_user error",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/69": 2
+    },
+    "generated": true,
+    "source_title": "A failed auth_query lookup leads to connection as auth_user!"
+  },
+  {
+    "query": "Why does pgbouncer allow login as the configured superuser when the authentication query returns no rows?",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/69": 2
+    },
+    "generated": true,
+    "source_title": "A failed auth_query lookup leads to connection as auth_user!"
+  },
+  {
+    "query": "GitHub Actions auto cancel jobs",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/issues/214": 2
+    },
+    "generated": true,
+    "source_title": "Set up jobs auto-cancel in GitHub Actions"
+  },
+  {
+    "query": "How do I automatically cancel older workflow runs in GitHub Actions?",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/issues/214": 2
+    },
+    "generated": true,
+    "source_title": "Set up jobs auto-cancel in GitHub Actions"
+  },
+  {
+    "query": "HikariCP metrics duplicate shutdown",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/203": 2
+    },
+    "generated": true,
+    "source_title": "Metrics not unregistered when pool is shut down"
+  },
+  {
+    "query": "Why does HikariCP throw a duplicate metric error after shutting down and restarting the pool, and how can I unregister metrics?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/203": 2
+    },
+    "generated": true,
+    "source_title": "Metrics not unregistered when pool is shut down"
+  },
+  {
+    "query": "sqlalchemy metadata comparison",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/680": 2
+    },
+    "generated": true,
+    "source_title": "metadata / table comparison method"
+  },
+  {
+    "query": "How can I verify if my SQLAlchemy models match the current database schema and find differences?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/680": 2
+    },
+    "generated": true,
+    "source_title": "metadata / table comparison method"
+  },
+  {
+    "query": "httpx SSLConfig TimeoutConfig requests parity",
+    "relevant": {
+      "https://github.com/encode/httpx/pull/76": 2
+    },
+    "generated": true,
+    "source_title": "Work on bringing API into parity with `requests`."
+  },
+  {
+    "query": "How can I align httpx timeout, verify, and cert options to mimic requests behavior?",
+    "relevant": {
+      "https://github.com/encode/httpx/pull/76": 2
+    },
+    "generated": true,
+    "source_title": "Work on bringing API into parity with `requests`."
+  },
+  {
+    "query": "psycopg sphinx 5.0 docs",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/pull/338": 2
+    },
+    "generated": true,
+    "source_title": "docs: fix build with sphinx 5.0"
+  },
+  {
+    "query": "How to resolve psycopg documentation build issue with Sphinx 5.x?",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/pull/338": 2
+    },
+    "generated": true,
+    "source_title": "docs: fix build with sphinx 5.0"
+  },
+  {
+    "query": "sqlalchemy version_column row versioning",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/140": 2
+    },
+    "generated": true,
+    "source_title": "add an option for row versioning"
+  },
+  {
+    "query": "How can I enable optimistic concurrency control in SQLAlchemy's ORM?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/140": 2
+    },
+    "generated": true,
+    "source_title": "add an option for row versioning"
+  },
+  {
+    "query": "sqlalchemy cascade save-update docs mismatch",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/1716": 2
+    },
+    "generated": true,
+    "source_title": "Discrepancy between \"Using the Session - Cascades\" and orm.relation API docs"
+  },
+  {
+    "query": "How does SQLAlchemy define the save-update cascade when a parent already exists in the session?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/1716": 2
+    },
+    "generated": true,
+    "source_title": "Discrepancy between \"Using the Session - Cascades\" and orm.relation API docs"
+  },
+  {
+    "query": "pgbouncer namefile parse warning",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/304": 2
+    },
+    "generated": true,
+    "source_title": "Namefile parsing could use some attention"
+  },
+  {
+    "query": "Why does pgbouncer silently ignore some hba rules that use @file namefile?",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/304": 2
+    },
+    "generated": true,
+    "source_title": "Namefile parsing could use some attention"
+  },
+  {
+    "query": "httpx http_versions client",
+    "relevant": {
+      "https://github.com/encode/httpx/pull/241": 2
+    },
+    "generated": true,
+    "source_title": "Allow configuration of supported HTTP protocol versions."
+  },
+  {
+    "query": "How do I configure HTTP/1.1 and HTTP/2 support in the httpx client?",
+    "relevant": {
+      "https://github.com/encode/httpx/pull/241": 2
+    },
+    "generated": true,
+    "source_title": "Allow configuration of supported HTTP protocol versions."
+  },
+  {
+    "query": "psycopg named parameters example confusion",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/pull/217": 2
+    },
+    "generated": true,
+    "source_title": "fix: confusing named parameters in example query"
+  },
+  {
+    "query": "Why did the psycopg example query change its parameter names from built-in types to custom keys?",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/pull/217": 2
+    },
+    "generated": true,
+    "source_title": "fix: confusing named parameters in example query"
+  },
+  {
+    "query": "pgbouncer double-free fopen parse_namefile",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/pull/301": 2
+    },
+    "generated": true,
+    "source_title": "Fix a double-free and a NULL pointer deref"
+  },
+  {
+    "query": "What change was made to pgbouncer to prevent double freeing when fopen fails?",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/pull/301": 2
+    },
+    "generated": true,
+    "source_title": "Fix a double-free and a NULL pointer deref"
+  },
+  {
+    "query": "pgbouncer rails db migrate failed",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/201": 2
+    },
+    "generated": true,
+    "source_title": "Run db migrate failed with pgbouncer."
+  },
+  {
+    "query": "Why does my Rails migration fail when using pgbouncer?",
+    "relevant": {
+      "https://github.com/pgbouncer/pgbouncer/issues/201": 2
+    },
+    "generated": true,
+    "source_title": "Run db migrate failed with pgbouncer."
+  },
+  {
+    "query": "psycopg mypy tests directory",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/pull/140": 2
+    },
+    "generated": true,
+    "source_title": "Let mypy check tests code"
+  },
+  {
+    "query": "How do I run mypy on the tests folder in psycopg?",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/pull/140": 2
+    },
+    "generated": true,
+    "source_title": "Let mypy check tests code"
+  },
+  {
+    "query": "psycopg asyncio blocking connect",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/issues/342": 2
+    },
+    "generated": true,
+    "source_title": "asyncio connect blocks event loop by running synchronous connect code "
+  },
+  {
+    "query": "Why does psycopg's asyncio mode block the event loop when acquiring a connection?",
+    "relevant": {
+      "https://github.com/psycopg/psycopg/issues/342": 2
+    },
+    "generated": true,
+    "source_title": "asyncio connect blocks event loop by running synchronous connect code "
+  },
+  {
+    "query": "SQLAlchemy alias duplicate join",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/1411": 2
+    },
+    "generated": true,
+    "source_title": "Using aliases only in func.substr() leads to extra table in select()'s join clause"
+  },
+  {
+    "query": "Why does referencing an aliased column only inside a func.substr expression add a duplicate join of the same table in SQLAlchemy queries?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/1411": 2
+    },
+    "generated": true,
+    "source_title": "Using aliases only in func.substr() leads to extra table in select()'s join clause"
+  },
+  {
+    "query": "Mapper.add_property typo docs",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/766": 2
+    },
+    "generated": true,
+    "source_title": "Typo in Mapper.add_property docs"
+  },
+  {
+    "query": "What is the correct wording for the Mapper.add_property description in the SQLAlchemy ORM mapper documentation?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/766": 2
+    },
+    "generated": true,
+    "source_title": "Typo in Mapper.add_property docs"
+  },
+  {
+    "query": "HikariCP debug logs pool stats",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/110": 2
+    },
+    "generated": true,
+    "source_title": "Not seeing all the debug logs"
+  },
+  {
+    "query": "Why doesn't HikariCP show pool status in logs with Play?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/110": 2
+    },
+    "generated": true,
+    "source_title": "Not seeing all the debug logs"
+  },
+  {
+    "query": "httpx missing link property",
+    "relevant": {
+      "https://github.com/encode/httpx/issues/205": 2
+    },
+    "generated": true,
+    "source_title": "Response missing `link` property for Requests compatibility"
+  },
+  {
+    "query": "Does httpx provide parsed link headers like requests, and how can I access them?",
+    "relevant": {
+      "https://github.com/encode/httpx/issues/205": 2
+    },
+    "generated": true,
+    "source_title": "Response missing `link` property for Requests compatibility"
+  },
+  {
+    "query": "HikariCP Hibernate4 wiki minimumPoolSize error",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/368": 2
+    },
+    "generated": true,
+    "source_title": "https://github.com/brettwooldridge/HikariCP/wiki/Hibernate4  wiki content error"
+  },
+  {
+    "query": "What causes the 'no method setMinimumPoolSize' exception in HikariCP's Hibernate4 configuration?",
+    "relevant": {
+      "https://github.com/brettwooldridge/HikariCP/issues/368": 2
+    },
+    "generated": true,
+    "source_title": "https://github.com/brettwooldridge/HikariCP/wiki/Hibernate4  wiki content error"
+  },
+  {
+    "query": "SQLAlchemy MS-SQL identity seed increment reflection",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/685": 2
+    },
+    "generated": true,
+    "source_title": "[PATCH] fix MS-SQL so that engine.reflection.ReflectionTest.testidentity pass"
+  },
+  {
+    "query": "Why does SQLAlchemy not read identity seed and increment when reflecting SQL Server tables?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/685": 2
+    },
+    "generated": true,
+    "source_title": "[PATCH] fix MS-SQL so that engine.reflection.ReflectionTest.testidentity pass"
+  },
+  {
+    "query": "sqlalchemy connection.execute memory leak",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/1684": 2
+    },
+    "generated": true,
+    "source_title": "Possibly memmory leak in connection.execute()"
+  },
+  {
+    "query": "Why does SQLAlchemy\u2019s execute method lead to increased memory usage?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/1684": 2
+    },
+    "generated": true,
+    "source_title": "Possibly memmory leak in connection.execute()"
+  },
+  {
+    "query": "sqlite trigger rollback exception",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/698": 2
+    },
+    "generated": true,
+    "source_title": "In SQLite, wrong exception on trigger rollbacks"
+  },
+  {
+    "query": "Why does SQLAlchemy raise an OperationalError when a SQLite trigger uses RAISE(ROLLBACK)?",
+    "relevant": {
+      "https://github.com/sqlalchemy/sqlalchemy/issues/698": 2
+    },
+    "generated": true,
+    "source_title": "In SQLite, wrong exception on trigger rollbacks"
+  }
+]

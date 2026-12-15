@@ -1,0 +1,47 @@
+{
+  "bm25": {
+    "recall@10": 0.9083,
+    "precision@10": 0.0908,
+    "mrr": 0.7294,
+    "ndcg@10": 0.7738,
+    "latency_p50_ms": 25.6,
+    "latency_p95_ms": 64.1,
+    "queries": 120
+  },
+  "vector": {
+    "recall@10": 0.9333,
+    "precision@10": 0.0933,
+    "mrr": 0.7167,
+    "ndcg@10": 0.769,
+    "latency_p50_ms": 34.2,
+    "latency_p95_ms": 72.8,
+    "queries": 120
+  },
+  "hybrid (RRF)": {
+    "recall@10": 0.95,
+    "precision@10": 0.095,
+    "mrr": 0.8037,
+    "ndcg@10": 0.8401,
+    "latency_p50_ms": 97.1,
+    "latency_p95_ms": 141.7,
+    "queries": 120
+  },
+  "hybrid + rerank": {
+    "recall@10": 0.9833,
+    "precision@10": 0.0983,
+    "mrr": 0.909,
+    "ndcg@10": 0.9277,
+    "latency_p50_ms": 3055.1,
+    "latency_p95_ms": 4388.4,
+    "queries": 120
+  },
+  "hybrid + recency 0.2": {
+    "recall@10": 0.95,
+    "precision@10": 0.095,
+    "mrr": 0.7953,
+    "ndcg@10": 0.8339,
+    "latency_p50_ms": 113.5,
+    "latency_p95_ms": 185.2,
+    "queries": 120
+  }
+}
